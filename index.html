@@ -1,37 +1,168 @@
-<html>
-    <head>
-        <title>StarBucks Coffee</title>
-        <link href="css/style.css" rel="stylesheet" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-    </head>
-    <body>
-        <header>
-            <div class="center">
-                <div class="logo"><img src="assets/logo.png" /></div><!--logo-->
-                <div class="menu">
-                    <a href="#">Home</a>
-                    <a href="#">About</a>
-                    <a href="#">Menu</a>
-                    <a href="#">What's New</a>
-                </div><!--menu-->
-            </div><!--center-->
-        </header>
-        <section class="sobre">
-            <div class="extras">
-                <img src="assets/img1.png" />
-                <div class="social-media">
-                    <a href=""><img src="assets/facebook.png" /></a>
-                    <a href=""><img src="assets/instagram.png" /></a>
-                    <a href=""><img src="assets/twitter.png" /></a>
-                </div>
-            </div><!--extras-->
-            <div class="center">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Starbucks Coffee</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="center">
+            <a href="#" class="logo">
+                <img
+                    src="assets/logo.png"
+                    alt="Logo da Starbucks"
+                >
+            </a>
+
+            <button
+                class="botao-menu"
+                id="botao-menu"
+                aria-label="Abrir menu"
+            >
+                ☰
+            </button>
+
+            <nav class="menu" id="menu">
+                <a href="#inicio">Home</a>
+                <a href="#sobre">About</a>
+                <a href="#produtos">Menu</a>
+                <a href="#novidades">What's New</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="sobre" id="inicio">
+
+            <div class="circulo" id="circulo"></div>
+
+            <div class="center conteudo-principal">
+
                 <div class="texto-sobre">
-                    <h1>It's not just Coffee<br/>It's <span style="color: #017143;">StarBucks</span></h1>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum ultricies euismod congue. Fusce sit amet ipsum at risus maximus sagittis. Donec id orci ut turpis viverra dignissim id quis sem. Nam eget lacus malesuada, scelerisque justo sit amet, cursus turpis. Donec a efficitur ex. Maecenas nunc sapien, semper sed iaculis sed, pharetra a magna. Curabitur a enim euismod, dignissim nisi eu, semper dui. Etiam non risus elit. Proin a lorem ut risus cursus hendrerit ac sed lorem.</p>
-                    <button>Learn More</button>
+                    <span class="destaque-superior">
+                        Starbucks Coffee
+                    </span>
+
+                    <h1>
+                        It's not just Coffee
+                        <br>
+
+                        It's
+                        <span id="nome-produto">
+                            Starbucks
+                        </span>
+                    </h1>
+
+                    <p id="descricao-produto">
+                        Experimente uma bebida cremosa, refrescante e cheia
+                        de sabor. Uma combinação especial preparada para
+                        deixar seu dia ainda melhor.
+                    </p>
+
+                    <button class="botao-saiba-mais" id="botao-saiba-mais">
+                        Learn More
+                    </button>
+                </div>
+
+                <div class="area-produto">
+                    <img
+                        src="assets/img1.png"
+                        alt="Bebida Starbucks"
+                        class="imagem-produto"
+                        id="imagem-produto"
+                    >
+
+                    <div class="seletor-produtos" id="seletor-produtos">
+                        <button
+                            class="miniatura ativa"
+                            data-imagem="assets/img1.png"
+                            data-cor="#017143"
+                            data-nome="Starbucks"
+                            data-descricao="Experimente uma bebida cremosa, refrescante e cheia de sabor. Uma combinação especial preparada para deixar seu dia ainda melhor."
+                            aria-label="Selecionar bebida verde"
+                        >
+                            <img
+                                src="assets/img1.png"
+                                alt="Miniatura da bebida verde"
+                            >
+                        </button>
+
+                        <button
+                            class="miniatura"
+                            data-imagem="assets/img2.png"
+                            data-cor="#eb7495"
+                            data-nome="Strawberry"
+                            data-descricao="Uma bebida doce e refrescante, preparada com sabores de morango e uma textura incrivelmente cremosa."
+                            aria-label="Selecionar bebida de morango"
+                        >
+                            <img
+                                src="assets/img2.png"
+                                alt="Miniatura da bebida de morango"
+                            >
+                        </button>
+
+                        <button
+                            class="miniatura"
+                            data-imagem="assets/img3.png"
+                            data-cor="#d8a85f"
+                            data-nome="Caramel"
+                            data-descricao="Uma combinação equilibrada de café, leite e caramelo para quem gosta de bebidas intensas e marcantes."
+                            aria-label="Selecionar bebida de caramelo"
+                        >
+                            <img
+                                src="assets/img3.png"
+                                alt="Miniatura da bebida de caramelo"
+                            >
+                        </button>
+                    </div>
                 </div>
             </div>
+
+            <div class="social-media">
+                <a
+                    href="#"
+                    aria-label="Facebook"
+                >
+                    <img
+                        src="assets/facebook.png"
+                        alt="Facebook"
+                    >
+                </a>
+
+                <a
+                    href="#"
+                    aria-label="Instagram"
+                >
+                    <img
+                        src="assets/instagram.png"
+                        alt="Instagram"
+                    >
+                </a>
+
+                <a
+                    href="#"
+                    aria-label="Twitter"
+                >
+                    <img
+                        src="assets/twitter.png"
+                        alt="Twitter"
+                    >
+                </a>
+            </div>
+
         </section>
-    </body>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
 </html>
